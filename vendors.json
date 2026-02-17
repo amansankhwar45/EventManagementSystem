@@ -1,0 +1,16 @@
+[
+    {
+        "name": "aman",
+        "email": "amansankhwar63@gmail.com",
+        "phone": "8545849692",
+        "company": "ABC"
+    },
+    {
+        "name": "aman",
+        "email": "amansankhwar63@gmail.com",
+        "phone": "8545849692",
+        "company": "abc",
+        "password": "aman1234",
+        "status": "Approved"
+    }
+]
